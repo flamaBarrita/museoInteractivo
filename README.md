@@ -1,38 +1,39 @@
-# 🥽 Nombre del Proyecto (Unity / WebXR)
+# 🦕 Micromuseo VR de Fauna Extinta y Amenazada (Unity — Meta Quest 2)
 
-> Experiencia interactiva en 3D desarrollada en Unity con soporte para **WebXR**, exploración espacial e interacción con objetos dentro de la escena.
+Proyecto de Realidad Virtual desarrollado en **Unity** con **URP**, **XR Interaction Toolkit** y **OpenXR** para **Meta Quest 2**, donde el visitante recorre una galería 3D, interactúa con tres especies —**Cuaga**, **Ballena Azul** y **Rinoceronte**— mediante rayos de control, consulta carteles informativos independientes y sigue su avance en un panel general (`Explorados: X/3`).
 
 ---
 
 ## ✨ Características principales
 
-- 🌐 **Compatibilidad WebXR:** Ejecutable directamente desde navegadores compatibles en PC, dispositivos móviles y visores VR.
-- 🏛️ **Entorno 3D Interactivo:** Recorrido libre por la habitación/escena con puntos de interés seleccionables.
-- 🎯 **Interacción y Raycast:** Selección de espacios y elementos mediante puntero, controladores XR o toque en pantalla.
-- ⚡ **Optimizado para WebGL:** Recursos, iluminación y colisiones configurados para carga rápida en web.
+* **Exploración y locomoción en VR:** Desplazamiento suave con palanca izquierda (`Continuous Move Provider`) y giro continuo con palanca derecha (`Continuous Turn Provider`) configurados sobre `XR Origin (XR Rig)`.
+* **Interacción por rayos:** Cada animal cuenta con colisionador y `XR Simple Interactable` enlazados a `MuseoManager` con índices `0`, `1` y `2`, además de soporte para interfaz en espacio mundial mediante `XR UI Input Module`.
+* **Lógica centralizada (`MuseoManager`):**
+  * Lleva el conteo de especies visitadas sin duplicados (`Explorados: 0/3` a `3/3`) y muestra un mensaje al completar el recorrido.
+  * Abre y cierra carteles independientes (`CartelAnimal1`, `CartelAnimal2`, `CartelAnimal3`).
+  * Gestiona audio ambiental (`AudioAmbiente`), efectos de interacción (`AudioInteraccion`), silencio y reinicio del recorrido.
+* **Soporte de modelos `.glb`:** Importación de activos 3D en formato `.glb` mediante `glTFast`.
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+## 🛠️ Herramientas y entorno
 
-| Herramienta / Paquete | Uso |
-| :--- | :--- |
-| **Unity** (`2022.3 LTS` / `6.x`) | Motor principal de desarrollo 3D |
-| **C#** | Lógica de interacción, raycasting y eventos |
-| **WebGL / WebXR Export** | Compilación y despliegue en navegador |
-| **XR Interaction Toolkit** *(si aplica)* | Manejo de rayos, selección e input XR |
+* **Sistema operativo:** Windows 11.
+* **Motor y renderizado:** Unity 6 con Universal Render Pipeline (**URP**).
+* **XR:** **XR Interaction Toolkit** (componentes y *Starter Assets* 3.x) + **OpenXR** (con perfil de interacción *Oculus Touch* habilitado para Android).
+* **Hardware y despliegue:** **Meta Quest 2** y **Meta VR Developer Hub** (**Device manager**) para instalación y pruebas de `.apk`.
 
 ---
 
-## 📁 Estructura del repositorio
+## 📁 Estructura del proyecto
 
 ```text
+proyecto-unity/
 ├── Assets/
-│   ├── Scenes/          # Escenas principales del proyecto
-│   ├── Scripts/         # Scripts en C# (interacción, UI, controladores)
-│   ├── Prefabs/         # Objetos reutilizables de la escena
-│   ├── Materials/       # Materiales y texturas
-│   └── Models/          # Modelos 3D importados
-├── Packages/            # Dependencias y manifiesto de Unity
-├── ProjectSettings/     # Configuración del proyecto y capas (Layers/Tags)
-└── .gitignore           # Exclusión de carpetas temporales (Library, Temp, Builds)
+│   ├── Scenes/          # Escena principal (TerminalScene)
+│   ├── Scripts/         # MuseoManager y lógica de interacción
+│   ├── Models/          # Modelos 3D en formato .glb (Cuaga, Ballena Azul, Rinoceronte)
+│   └── Audio/           # Pistas y efectos de sonido
+├── Packages/            # Dependencias del paquete (URP, XRI, OpenXR, glTFast)
+├── ProjectSettings/     # Configuración de XR Plug-in Management, Quality y Android
+└── README.md
