@@ -1,0 +1,54 @@
+# This .gitignore file should be placed at the root of your Unity project
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# MemoryCapture can leave dump files in root folder
+*.stackdump
+
+# Certificados y contraseñas locales
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# Archivos generados por IDEs / Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Builds por plataforma
+*.apk
+*.aab
+*.ipa
+*.unitypackage
+
+# Crashlytics / temporales
+sysinfo.txt
+[Aa]ssets/AssetStoreTools*
+[Aa]ssets/AddressableAssetsData/*/*.bin*
+
+# Builds y carpetas generadas al exportar
+*BackUpThisFolder_ButDontShipItWithYourGame/
+*il2cppOutput/
+/[Bb]uild/
+/[Bb]uilds/

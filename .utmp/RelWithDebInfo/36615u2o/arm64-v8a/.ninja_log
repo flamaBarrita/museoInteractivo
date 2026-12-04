@@ -1,0 +1,12 @@
+# ninja log v5
+232	1521	8179897887168343	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	d3776fb395dcf469
+1529	2286	8179897894419617	C:/Users/mario/testRV/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/36615u2o/obj/arm64-v8a/libswappywrapper.so	7cc4e3315dcc9fc1
+69	4647	8179897918293198	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	418dff5a13799e95
+95	4717	8179897918973079	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	85dcf3bbc1cf16c4
+2	4770	8179897919576476	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	9933bbf1d59cf089
+162	4790	8179897919697385	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	429d719f8ed7ef58
+26	4981	8179897921649068	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	406fa603c821a991
+197	5267	8179897924638733	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	383d238c700feca5
+128	5364	8179897925624026	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	31a67aba76de7b20
+48	5605	8179897928039512	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	801707771a446745
+5606	5850	8179897930498290	C:/Users/mario/testRV/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/36615u2o/obj/arm64-v8a/libgame.so	75e08ff146523f77
